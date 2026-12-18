@@ -1,0 +1,12 @@
+
+customer_id,name,age,email,city,salary
+101,Rahul,22,rahul@gmail.com,Hyderabad,25000
+102,Anjali,25,anjali@gmail.com,Chennai,30000
+103,,28,,Bangalore,35000
+104,John,abc,john@gmail.com,Hyderabad,40000
+105,Priya,24,priya@gmail.com,Chennai,
+106,Rahul,22,rahul@gmail.com,Hyderabad,25000
+107,Amit,,amit@gmail.com,Delhi,28000
+108,Sara,27,sara@gmail.com,hyderabad,32000
+109,Kiran,30,kiran@gmail.com,Delhi,45000
+110,Meena,26,meena@gmail.com,Chennai,invalid
